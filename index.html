@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open World</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0d1a; color: #fff;
+    font-family: system-ui, sans-serif; }
+  #spiel { display: block; width: 100%; height: 100%; outline: none; }
+  #laden { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 14px; text-align: center; padding: 20px; }
+  h1 { margin: 0; color: #ffcc33; font-size: 48px; }
+  progress { width: min(360px, 70vw); accent-color: #f27333; }
+</style>
+</head>
+<body>
+<canvas id="spiel"></canvas>
+<div id="laden">
+  <h1>OPEN WORLD</h1>
+  <div id="stand">Lädt …</div>
+  <progress id="balken" max="100" value="0"></progress>
+  <div>Am besten am PC mit Chrome, Edge oder Firefox.</div>
+</div>
+<script>
+  // Ton erst nach dem ersten Klick oder Tastendruck (Vorgabe der Browser)
+  (() => {
+    const offen = [];
+    const Echt = window.AudioContext;
+    if (!Echt) return;
+    window.AudioContext = class extends Echt {
+      constructor(...a) { super(...a); offen.push(this); }
+    };
+    const wecken = () => offen.forEach((c) => c.state === "suspended" && c.resume());
+    for (const art of ["pointerdown", "keydown"]) addEventListener(art, wecken, true);
+  })();
+  document.addEventListener("contextmenu", (e) => e.preventDefault());
+</script>
+<script src="netz.js"></script>
+<script type="module">
+  import init from "./open-world.js";
+  const stand = document.getElementById("stand");
+  const balken = document.getElementById("balken");
+  try {
+    const antwort = await fetch("open-world_bg.wasm");
+    // Größe steht fest, weil der Server die Datei gepackt schickt
+    const gesamt = 49383380;
+    let da = 0;
+    const zaehlen = antwort.body.pipeThrough(new TransformStream({
+      transform(stueck, ziel) {
+        da += stueck.byteLength;
+        balken.value = Math.min(100, (da / gesamt) * 100);
+        stand.textContent = `Lädt … ${Math.round(da / 1e6)} von ${Math.round(gesamt / 1e6)} MB`;
+        ziel.enqueue(stueck);
+      },
+    }));
+    await init({ module_or_path: new Response(zaehlen, { headers: { "Content-Type": "application/wasm" } }) });
+  } catch (e) {
+    // winit verlässt den Start mit einer Ausnahme, das ist kein Fehler
+    if (!String(e).includes("Using exceptions for control flow")) {
+      stand.textContent = "Das Spiel konnte nicht starten: " + e;
+      throw e;
+    }
+  }
+  document.getElementById("laden").remove();
+</script>
+</body>
+</html>
