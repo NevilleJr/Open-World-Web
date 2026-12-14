@@ -44,7 +44,7 @@
   try {
     const antwort = await fetch("open-world_bg.wasm");
     // Größe steht fest, weil der Server die Datei gepackt schickt
-    const gesamt = 49383380;
+    const gesamt = 49423055;
     let da = 0;
     const zaehlen = antwort.body.pipeThrough(new TransformStream({
       transform(stueck, ziel) {
