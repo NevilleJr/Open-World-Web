@@ -89,3 +89,10 @@ Alle von https://poly.pizza. **CC0** (keine Namensnennung nötig):
 | yacht.glb | „Yacht“ von Alex Safayan | https://poly.pizza/m/9znU2c-dTSR |
 | garage.glb | „Garage + Workshop“ von Richard A | https://poly.pizza/m/4IWDBFbcO9E |
 | lagerhalle.glb | „Warehouse“ von Lavender Harmony | https://poly.pizza/m/fsxbktzB1zo |
+
+## Symbole für Inventar und Handy (assets/ikonen)
+Alle von game-icons.net, Lizenz CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), Zuordnung nach Autor:
+- Lorc: treasure-map, aerial-signal, armor-vest, scroll-unfurled, world, cog
+- Delapouite: smartphone, pendant-key, wallet, flashlight, id-card, lockpicks, crowbar, drill, robber-mask, gloves, backpack, walkie-talkie, binoculars, bolt-cutter, box-cutter, stethoscope, laptop, rope-coil, ladder, passport, key-card, zipper, scuba-tanks, primitive-torch, toolbox, car-key, chat-bubble, shopping-bag, checklist, money-stack, coins
+- Guard13007: soda-can
+- Andy Meneely: police-badge
