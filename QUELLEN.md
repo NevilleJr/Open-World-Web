@@ -1,6 +1,6 @@
 # Modelle der Vorschau
 
-Alle unter **CC0** (frei nutzbar, keine Namensnennung nötig), geladen am 12.12.2026 von https://poly.pizza.
+Soweit nicht anders angegeben **CC0** (frei nutzbar, keine Namensnennung nötig). Die ersten Modelle wurden am 12.12.2026 von https://poly.pizza geladen; Modelle unter CC-BY stehen weiter unten.
 
 | Datei | Urheber | Seite |
 |---|---|---|
@@ -53,3 +53,39 @@ Alle von **Kenney**, CC0, aus dem Paket „City Kit“: https://poly.pizza/bundl
 | turm5.glb | https://poly.pizza/m/XST1j6kYsL |
 | turm6.glb | https://poly.pizza/m/obYD8hWLTZ |
 | buero1.glb … buero7.glb | „Large Building“ aus demselben Paket (z. B. https://poly.pizza/m/3IhrYZp6tP) |
+
+## Supercar (geladen am 14.12.2026)
+
+| Datei | Urheber | Seite |
+|---|---|---|
+| supercar.glb | Quaternius (CC0) | https://poly.pizza/m/unqqkULtRU |
+
+## Grafikupdate (geladen am 14.12.2026)
+
+Alle von https://poly.pizza. **CC0** (keine Namensnennung nötig):
+
+| Datei | Urheber | Seite |
+|---|---|---|
+| haus1.glb … haus5.glb | Kenney | https://poly.pizza/m/hmXhiLDf8D, /htvFgnVP4d, /md92wqkDqS, /7VSVwAg2T3, /sGgL4Nt7I7 |
+| baum.glb, tanne.glb, fels.glb | Kenney | https://poly.pizza/m/QN3Ru02ayU, /ORCbG8dslS, /cBqdRdLDDL |
+| hydrant.glb, muelleimer.glb | Quaternius | https://poly.pizza/m/DKkMQbEklp, /vlVx279xut |
+| schild.glb, zaun.glb | Quaternius | https://poly.pizza/m/4MSsNFk5fc, /e02PFKKhbr |
+| container1.glb, container2.glb | Quaternius | https://poly.pizza/m/vzzCNUB6Zn, /h5RUr3vlcS |
+| riesenrad_*.glb (in drei Teile geschnitten), geschenk.glb | CreativeTrio | https://poly.pizza/m/6CepsZjXBw, /LVg3ynJDxa |
+| helikopter_*.glb (Rotor abgetrennt) | kazuma | https://poly.pizza/m/EQJ2MECUbx |
+| kran.glb | cg_world | https://poly.pizza/m/17aBNzIsVg |
+| leuchtturm.glb | MaverickFX | https://poly.pizza/m/KRebJXIRb8 |
+| brunnen.glb | Isa Lousberg | https://poly.pizza/m/WHc7dwttlk |
+
+**CC-BY 3.0** (Namensnennung Pflicht, https://creativecommons.org/licenses/by/3.0/):
+
+| Datei | Titel und Urheber | Seite |
+|---|---|---|
+| rennwagen.glb | von Ignition Labs; geändert: Dach und Seitenfenster entfernt, Sitze ergänzt, Wappen und Reifenschrift übermalt | https://poly.pizza/m/5zUWP5UsLg- |
+| kasino.glb | „Casino“ von Poly by Google | https://poly.pizza/m/ch4RRNmqTUI |
+| stadion.glb | „Football stadium“ von Poly by Google | https://poly.pizza/m/6TZCkGh76m5 |
+| tafel.glb | „Billboard“ von Poly by Google | https://poly.pizza/m/eeP3ZFAapFq |
+| tankstelle.glb | „Gas Station“ von Alex Safayan | https://poly.pizza/m/7rUkCX-AIR2 |
+| yacht.glb | „Yacht“ von Alex Safayan | https://poly.pizza/m/9znU2c-dTSR |
+| garage.glb | „Garage + Workshop“ von Richard A | https://poly.pizza/m/4IWDBFbcO9E |
+| lagerhalle.glb | „Warehouse“ von Lavender Harmony | https://poly.pizza/m/fsxbktzB1zo |
